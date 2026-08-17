@@ -35,7 +35,8 @@ ul {
 
 .site-header {
     width: 100%;
-    background-color: #ffffff;
+    /* background-color: #ffffff; */
+    background: #071a33;
     border-bottom: 1px solid #e5e7eb;
 
     position: sticky;
@@ -52,6 +53,8 @@ ul {
     display: flex;
     align-items: center;
     justify-content: space-between;
+
+     /* background: #071a33; */
 }
 
 
@@ -119,7 +122,7 @@ ul {
    HERO
 ========================= */
 
-.hero {
+/* .hero {
     max-width: none;
 
     min-height: 720px;
@@ -139,6 +142,28 @@ ul {
             transparent 45%
         ),
         #ffffff;
+} */
+
+.hero {
+    min-height: 700px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 100px 80px;
+
+    background-image:
+        linear-gradient(
+            rgba(3, 15, 35, 0.45),
+            rgba(3, 15, 35, 0.45)
+        ),
+        url("images/hero-background.png");
+
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+
+    color: white;
 }
 
 .hero-content {
@@ -261,6 +286,15 @@ ul {
 
 /* TRUST SECTION */
 
+/* .hero-trust {
+    margin-top: 75px;
+
+    display: flex;
+    justify-content: center;
+
+    gap: 80px;
+} */
+
 .hero-trust {
     margin-top: 75px;
 
@@ -270,6 +304,7 @@ ul {
     gap: 80px;
 }
 
+
 .hero-trust div {
     display: flex;
     flex-direction: column;
@@ -277,7 +312,7 @@ ul {
     gap: 4px;
 }
 
-.hero-trust strong {
+/* .hero-trust strong {
     font-size: 16px;
     color: #111827;
 }
@@ -285,6 +320,14 @@ ul {
 .hero-trust span {
     font-size: 13px;
     color: #9ca3af;
+} */
+
+.hero-trust strong {
+    color: white;
+}
+
+.hero-trust span {
+    color: #dbe7f5;
 }
 
 /* =========================
@@ -980,4 +1023,165 @@ footer {
 
     background-color: #111827;
     color: #9ca3af;
+}
+/* HERO TEXT */
+.hero h1 {
+    color: #ffffff;
+}
+
+.hero p {
+    color: #e5e7eb;
+}
+.logo img {
+    width: 180px;
+    height: auto;
+    display: block;
+     mix-blend-mode: screen;
+}
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .site-header .navbar {
+        padding: 12px 15px;
+    }
+
+    .logo img {
+        width: 130px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-button {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+
+    /* HERO */
+    .hero {
+        min-height: auto;
+        padding: 80px 25px;
+        background-position: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+        line-height: 1.15;
+        letter-spacing: -1px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+        width: 100%;
+    }
+
+
+    /* HERO TRUST */
+    .hero-trust {
+        margin-top: 45px;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .hero-trust > div {
+        width: 100%;
+    }
+
+
+    /* ABOUT */
+    .about-section {
+        padding: 80px 20px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .about-content h2 {
+        font-size: 36px;
+        line-height: 1.15;
+    }
+
+    .about-content > p:not(.section-label) {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .about-point {
+        grid-template-columns: 40px 1fr;
+        gap: 15px;
+    }
+
+        /* PROCESS */
+    #process {
+        padding: 70px 20px;
+        text-align: center;
+    }
+
+    #process > div {
+        display: block;
+        width: 100%;
+        margin: 0 0 30px 0;
+        padding: 20px;
+    }
+
+    #process > div:last-child {
+        margin-bottom: 0;
+    }
+
+        /* CONTACT */
+    .contact-section {
+        padding: 70px 20px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-info h2 {
+        font-size: 36px;
+        line-height: 1.15;
+    }
+
+    .contact-description {
+        font-size: 16px;
+    }
+
+    .contact-form-container {
+        padding: 25px 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        width: 100%;
+    }
 }
